@@ -579,7 +579,7 @@ class ApprovalMiddleware(FunctionMiddleware):
                         ):
                             reason = "unsupported_shell_configuration"
                         else:
-                            prepared_shell = prepare_shell(
+                            prepared_shell = await prepare_shell(
                                 shell_tool.shell,
                                 cmd,
                                 observed.executables,
